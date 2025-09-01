@@ -24,7 +24,7 @@ suspend fun loadContributorsProgress(
         updateResults(allUsers, false)
         allHandled.countDown()
     }
-    allHandled.await();
+    allHandled.await()
     updateResults(allUsers, true)
 
 }
